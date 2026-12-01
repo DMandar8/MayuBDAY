@@ -1,0 +1,13 @@
+Add your four photos to this folder using these exact filenames:
+
+'
+'photo-1-landscape.jpg  — your one landscape photo (recommended 16:9)
+'
+'photo-2-portrait.jpg   — portrait / standing iPhone photo
+'
+'photo-3-portrait.jpg   — portrait / standing iPhone photo
+'
+'photo-4-portrait.jpg   — portrait / standing iPhone photo
+
+'
+'Keep the original image orientation. The website crops them neatly into landscape and portrait frames.

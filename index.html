@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff2f5">
+<title>For My Bubu ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#fffaf2;--paper:#fffdf8;--pink:#ffd8e3;--pink2:#ffb9ce;--rose:#e989a8;
+  --berry:#9d526f;--brown:#805a50;--cocoa:#684940;--ink:#654b50;--muted:#a47f84;
+  --line:#f5d9d8;--shadow:0 16px 42px rgba(157,82,111,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Quicksand',sans-serif;overflow-x:hidden}
+button{font:inherit}
+img{max-width:100%}
+.hidden{display:none!important}
+h1,h2,h3,.hand{font-family:'Baloo 2',cursive}
+h1,h2,p{margin-top:0}
+a{color:inherit}
+.paper-dots{background-image:radial-gradient(#f3cbd2 1px,transparent 1px);background-size:19px 19px}
+.top-ribbon{position:relative;z-index:2;text-align:center;padding:9px 12px;background:#f8dce2;color:#98566d;font-size:.78rem;font-weight:700;letter-spacing:.04em}
+.top-ribbon span{margin:0 7px}
+.float-bg{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float-bg i{position:absolute;bottom:-50px;font-style:normal;opacity:.42;animation:drift linear infinite}
+@keyframes drift{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.page{position:relative;z-index:1}
+.wrap{width:min(1080px,calc(100% - 34px));margin:auto}
+.hero{padding:48px 0 44px;text-align:center;position:relative}
+.hero-tag{display:inline-block;background:#fff;border:1px solid var(--line);padding:8px 17px;border-radius:999px;color:var(--berry);font-size:.78rem;font-weight:700;box-shadow:0 5px 18px #d88aa31c}
+.hero h1{font-size:clamp(3.4rem,10vw,7.2rem);line-height:.9;color:var(--cocoa);margin:21px 0 12px;letter-spacing:-.04em}
+.hero h1 em{font-style:normal;color:var(--rose);display:block}
+.hero-sub{font-size:1.02rem;line-height:1.8;color:var(--muted);max-width:600px;margin:0 auto 20px}
+.hero-sub b{color:var(--berry)}
+.hero-stickers{font-size:1.5rem;letter-spacing:.25em;margin:15px 0}
+.hero-art{max-width:760px;margin:24px auto 0;border:9px solid #fff;border-radius:32px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:#f7dce8}
+.hero-art img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 43%}
+.art-caption{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fffdf0eF;padding:8px 15px;border-radius:999px;color:var(--berry);font-size:.8rem;font-weight:800}
+.speech{position:absolute;top:18px;left:18px;background:#fff;border:2px solid #f3c1d0;padding:10px 15px;border-radius:18px 18px 18px 4px;font-family:'Baloo 2';font-weight:800;color:var(--berry);transform:rotate(-5deg)}
+.section{padding:52px 0}
+.section-head{text-align:center;margin-bottom:24px}
+.kicker{text-transform:uppercase;letter-spacing:.19em;color:var(--rose);font-size:.68rem;font-weight:800}
+.section-head h2{font-size:clamp(2rem,6vw,3.3rem);line-height:1.05;color:var(--cocoa);margin:8px 0}
+.section-head p{color:var(--muted);line-height:1.7;margin:0}
+.panel{background:var(--paper);border:2px solid #f7e3df;border-radius:26px;box-shadow:var(--shadow);padding:26px;position:relative}
+.panel:before{content:'♡';position:absolute;right:17px;top:8px;color:#f2b8c7;font-size:1.5rem}
+.love-note{text-align:center;max-width:780px;margin:auto}
+.love-note .big{font-size:2.7rem}
+.love-note h2{font-size:2rem;color:var(--berry);margin:5px 0}
+.love-note p{line-height:1.9;color:#8f7074;margin:0 auto;max-width:620px}
+.name-cloud{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:20px 0 0}
+.name-cloud span{background:#fff0f4;border:1px solid #f8d5df;color:#a35e78;border-radius:999px;padding:7px 13px;font-size:.8rem;font-weight:800}
+.tenor-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.gif-card{background:#fff;border:2px solid #f6dfe3;border-radius:22px;padding:10px;box-shadow:0 9px 24px rgba(157,82,111,.08);min-width:0}
+.gif-card .tenor-gif-embed{border-radius:15px;overflow:hidden}
+.gif-card p{text-align:center;margin:9px 2px 2px;color:var(--berry);font-family:'Baloo 2';font-weight:700}
+.tenor-gif-embed{max-width:100%;margin:0 auto}
+.feature-gif{max-width:310px;margin:20px auto 0;background:white;border:7px solid white;border-radius:26px;box-shadow:var(--shadow);overflow:hidden}
+.feature-gif .tenor-gif-embed{margin:0}
+.feature-gif-caption{text-align:center;color:var(--berry);font-family:'Baloo 2';font-size:1rem;font-weight:800;padding:8px}
+.coffee-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.coffee-copy h3{font-size:2rem;color:var(--cocoa);margin:0 0 8px}
+.coffee-copy p{line-height:1.8;color:var(--muted)}
+.coffee-cup{font-size:4rem;display:inline-block;animation:steam 2.3s ease-in-out infinite}
+@keyframes steam{50%{transform:translateY(-7px) rotate(-5deg)}}
+.coffee-card{background:#f7e8dc;border:2px dashed #d8b8a7;border-radius:24px;padding:20px;text-align:center}
+.coffee-card .tenor-gif-embed{max-width:260px}
+.trip-layout{display:grid;grid-template-columns:minmax(0,1fr) 1.15fr;gap:24px;align-items:center}
+.trip-photo{width:100%;max-width:370px;justify-self:center}
+.trip-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;border:9px solid white;border-radius:16px;box-shadow:0 12px 28px #805a5020;transform:rotate(-2deg);background:#f7dce8}
+.memory-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
+.memory-card{background:#fff;border:7px solid #fff;border-radius:17px;box-shadow:0 12px 28px #805a5020;padding:0 0 9px;overflow:hidden;transform:rotate(var(--tilt,-1deg))}
+.memory-card:nth-child(even){--tilt:1.3deg}
+.memory-card img{display:block;width:100%;object-fit:cover;background:#f7dce8}
+.memory-card.landscape{grid-column:span 2}
+.memory-card.landscape img{aspect-ratio:16/9}
+.memory-card.portrait img{aspect-ratio:3/4}
+.memory-card figcaption{text-align:center;font-family:'Baloo 2';font-weight:700;color:var(--berry);padding:8px 3px 0;font-size:.95rem}
+.photo-caption{text-align:center;font-family:'Baloo 2';font-weight:700;color:var(--berry);margin:15px 0 0}
+.trip-copy h3{font-size:2rem;color:var(--cocoa);margin:0 0 8px}
+.trip-copy p{line-height:1.8;color:var(--muted)}
+.ticket{display:inline-block;background:#fff0d9;border:1px dashed #d7a878;border-radius:9px;padding:9px 13px;color:#946c4d;font-size:.8rem;font-weight:800;transform:rotate(-2deg)}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.reason{background:white;border:2px solid #f7e1e4;border-radius:20px;text-align:center;padding:21px 14px;box-shadow:0 8px 20px #b96f8a10}
+.reason .emoji{font-size:2rem}
+.reason h3{color:var(--berry);font-size:1.15rem;margin:7px 0 4px}
+.reason p{font-size:.85rem;line-height:1.65;color:var(--muted);margin:0}
+.letter{max-width:760px;margin:auto;background:#fffdf8;border:2px dashed #efc5cf;border-radius:22px;padding:30px 26px;text-align:center;position:relative}
+.letter:before,.letter:after{content:'🎀';position:absolute;font-size:1.8rem;top:-17px}
+.letter:before{left:18px}.letter:after{right:18px}
+.letter h2{color:var(--berry);font-size:2rem}
+.letter p{white-space:pre-line;line-height:1.95;color:#85696f;text-align:left}
+.letter .sign{font-family:'Baloo 2';font-size:1.4rem;color:var(--rose);text-align:right;margin:0}
+.dream{background:linear-gradient(135deg,#f1e6ff,#ffe6ef);border:2px solid white;border-radius:27px;padding:27px;text-align:center;box-shadow:var(--shadow)}
+.dream h3{font-size:2rem;color:#855b88;margin:0 0 6px}
+.dream p{line-height:1.8;color:#886d8e;max-width:650px;margin:0 auto 15px}
+.dream .dream-emoji{font-size:2rem;letter-spacing:.2em}
+.footer{text-align:center;padding:45px 16px 60px;color:#a77b86}
+.footer .huge{font-family:'Baloo 2';font-size:clamp(2rem,7vw,4rem);line-height:1;color:var(--rose)}
+.footer p{margin:10px 0 0;line-height:1.8}
+.pill{display:inline-block;margin-top:18px;background:#fff;border:1px solid #f3cdd7;border-radius:999px;padding:9px 15px;color:var(--berry);font-size:.8rem;font-weight:800}
+.divider-heart{text-align:center;color:#e9a9bc;letter-spacing:.5em;font-size:1.1rem;padding:4px 0}
+#gate{min-height:100svh;display:grid;place-items:center;padding:24px 15px;position:relative;z-index:5;background:radial-gradient(circle at 50% 20%,#fff 0,#fff6f6 40%,#fce8ee 100%)}
+.gate-card{width:min(520px,100%);text-align:center;padding:35px 23px 30px;background:#fffdfb;border:3px solid white;border-radius:32px;box-shadow:0 22px 65px #b96f8a22;position:relative;overflow:hidden}
+.gate-card:before,.gate-card:after{content:'♡';position:absolute;color:#ffe0e8;font-size:5rem;line-height:1}
+.gate-card:before{left:-8px;top:-14px}.gate-card:after{right:-8px;bottom:-22px}
+.gate-bear{font-size:3.5rem;animation:bounce 1.7s ease-in-out infinite}
+@keyframes bounce{50%{transform:translateY(-9px) rotate(5deg)}}
+.gate-card h1{font-size:clamp(2.2rem,8vw,3.4rem);line-height:1;color:var(--cocoa);margin:8px 0}
+.gate-card h1 span{color:var(--rose)}
+.gate-card>p{color:var(--muted);line-height:1.7;max-width:390px;margin:10px auto 18px}
+.countdown{display:flex;justify-content:center;gap:9px;margin:22px 0}
+.time{background:#fff0f4;border:1px solid #f6d5df;border-radius:16px;padding:12px 8px;min-width:68px}
+.time strong{display:block;font-family:'Baloo 2';font-size:2rem;line-height:1;color:var(--berry);font-variant-numeric:tabular-nums}
+.time small{font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:#a47f84;font-weight:800}
+.gate-foot{font-size:.8rem!important;margin-bottom:0!important}
+#celebration{position:fixed;inset:0;z-index:20;pointer-events:none;overflow:hidden}
+.party-bit{position:absolute;top:-55px;left:var(--x);font-size:var(--size);animation:party-fall var(--duration) linear forwards;filter:drop-shadow(0 3px 3px #b95f7b22)}
+@keyframes party-fall{0%{transform:translate3d(0,-7vh,0) rotate(0deg) scale(.65);opacity:0}8%{opacity:1}85%{opacity:1}100%{transform:translate3d(var(--sway),110vh,0) rotate(var(--spin)) scale(1.1);opacity:0}}
+.party-banner{position:fixed;z-index:21;top:16px;left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 28px);background:#fffdf5ee;border:2px solid white;box-shadow:var(--shadow);border-radius:999px;padding:10px 17px;color:var(--berry);font-family:'Baloo 2';font-weight:800;text-align:center;animation:banner-pop .6s cubic-bezier(.2,1.5,.4,1)}
+@keyframes banner-pop{from{transform:translate(-50%,-25px) scale(.7);opacity:0}to{transform:translate(-50%,0) scale(1);opacity:1}}
+@media(max-width:760px){
+ .tenor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .coffee-layout,.trip-layout{grid-template-columns:1fr}
+ .trip-photo{max-width:330px}
+ .memory-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .hero{padding-top:38px}
+}
+@media(max-width:480px){
+ .wrap{width:min(100% - 24px,1080px)}
+ .section{padding:38px 0}
+ .tenor-grid{gap:10px}
+ .gif-card{padding:7px;border-radius:17px}
+ .gif-card p{font-size:.9rem}
+ .panel{padding:20px}
+ .reasons{grid-template-columns:1fr}
+ .countdown{gap:5px}
+ .time{min-width:57px;padding:11px 4px}
+ .time strong{font-size:1.65rem}
+ .time small{font-size:.55rem}
+ .hero-art{border-width:6px;border-radius:23px}
+ .art-caption{font-size:.68rem;bottom:7px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<div class="float-bg" id="floatBg" aria-hidden="true"></div>
+
+<!-- Countdown lock screen -->
+<main id="gate">
+  <div class="gate-card">
+    <div class="gate-bear">🐻‍❄️💗🐻</div>
+    <div class="kicker">pssst... bubu, this is for you</div>
+    <h1 class="hand">A little surprise<br><span>for my Bubu!</span></h1>
+    <p>Someone has been making a tiny world full of hugs, coffee, memories and a whole lot of love. Your special day unlocks at midnight. 🥹</p>
+    <div class="name-cloud"><span>Bubu</span><span>Minu</span><span>Mau</span><span>Mayu</span><span>Pillu</span><span>Tingu</span></div>
+    <div class="countdown" aria-label="Countdown to birthday">
+      <div class="time"><strong id="days">00</strong><small>Days</small></div>
+      <div class="time"><strong id="hours">00</strong><small>Hours</small></div>
+      <div class="time"><strong id="minutes">00</strong><small>Minutes</small></div>
+      <div class="time"><strong id="seconds">00</strong><small>Seconds</small></div>
+    </div>
+    <p class="gate-foot">🎀 2 December 2026 · 12:00 AM IST 🎀</p>
+  </div>
+</main>
+
+<div id="birthday" class="hidden page">
+  <div class="top-ribbon">♡ made with extra hugs, coffee &amp; love <span>✦</span> only for my Bubu ♡</div>
+
+  <header class="hero wrap">
+    <div class="hero-tag">🎀 the world is celebrating YOU today 🎀</div>
+    <div class="hero-stickers">🧸 💗 ☕ 🌷 ✨</div>
+    <h1>Happy Birthday,<em>My Bubu!</em></h1>
+    <p class="hero-sub">To my <b>Minu, Mau, Mayu, Pillu &amp; Tingu</b> — the cutest human in my whole universe. Today, you are the main character. Always. 💕</p>
+    <div class="hero-art">
+      <img src="assets/bubu-dudu-concert-art.png" alt="A cute bear cheering for a bear singing on a pink concert stage">
+      <div class="speech">BUBU BUBU!!! 📣</div>
+      <div class="art-caption">Dudu in the crowd, cheering for his superstar Bubu ♡</div>
+    </div>
+    <div class="feature-gif">
+      <div class="tenor-gif-embed" data-postid="16942659129016571369" data-share-method="host" data-aspect-ratio="1" data-width="100%">
+        <a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-16942659129016571369">Bubu Dudu Sseeyall Sticker</a>
+        from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a>
+      </div>
+      <div class="feature-gif-caption">A biiiiig birthday hug from Dudu to Bubu! 💗</div>
+    </div>
+  </header>
+
+  <div class="divider-heart">♡ ✦ ♡ ✦ ♡</div>
+
+  <section class="section wrap">
+    <div class="love-note panel">
+      <div class="big">💌</div>
+      <div class="kicker">a tiny note from your Dudu</div>
+      <h2>To my favourite person...</h2>
+      <p>Another year of you, another million reasons to smile. You make my life brighter, softer, funnier and so much happier. I hope today gives you even a little bit of the happiness you give me every day. I love you, my Bubu. ♡</p>
+      <div class="name-cloud"><span>My Bubu</span><span>My Minu</span><span>My Mau</span><span>My Mayu</span><span>My Pillu</span><span>My Tingu</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">cutest things on the internet</div><h2>Our little Bubu-Dudu corner 🧸</h2><p>Because one cute GIF is simply not enough.</p></div>
+    <div class="tenor-grid">
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="11631405309071002068" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/peach-and-goma-bed-peach-and-goma-tummy-rub-gif-11631405309071002068">Peach And Goma Bed Tummy Rub GIF</a> from <a href="https://tenor.com/search/peach+and+goma+bed-gifs">Peach And Goma Bed GIFs</a></div><p>cuddle cuddle ♡</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="6528988118635085144" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/peach-loves-goma-peach-and-goma-peach-cat-goma-cat-peach-gif-6528988118635085144">Peach Loves Goma</a> from <a href="https://tenor.com/search/peach+loves+goma-gifs">Peach Loves Goma GIFs</a></div><p>that's us hehe 💞</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="3455693249112931414" data-share-method="host" data-aspect-ratio="1.06195" data-width="100%"><a href="https://tenor.com/view/images-bubu-dudu-gif-3455693249112931414">Bubu Dudu GIF</a></div><p>tiny cuties</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="1539404808537329059" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/milk-and-mocha-birthday-birthday-milk-birthday-gif-1539404808537329059">Milk And Mocha Birthday</a></div><p>birthday bear! 🎂</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="1095512931970475132" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/milk-mocha-bear-milk-mocha-milk-and-mocha-milk-and-mocha-bear-mocha-bear-gif-1095512931970475132">Milk Mocha Bear</a></div><p>bear hugs incoming</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="11170283524009636446" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/sseeyall-bubu-dudu-gif-11170283524009636446">Bubu Dudu Sticker</a></div><p>mwah mwah 😚</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="10238088214536661774" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-bubu-dudu-bubbu-tonibear-gif-10238088214536661774">Bubu Dudu Sticker</a></div><p>my favourite duo</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="18239311779958922047" data-share-method="host" data-aspect-ratio="1.07792" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-18239311779958922047">Bubu Dudu Sticker</a></div><p>just one more hug ♡</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="15115009436133024653" data-share-method="host" data-aspect-ratio="1.18009" data-width="100%"><a href="https://tenor.com/view/dudu-giving-flowers-bubu-flowers-cute-sweet-i-love-you-gif-15115009436133024653">Dudu Giving Flowers</a></div><p>flowers for my Bubu 🌷</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="12025105638944115225" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/dudu-osmi-mart-bear-gif-12025105638944115225">Dudu Bear</a></div><p>boop! 🐻</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="2678315306440123270" data-share-method="host" data-aspect-ratio="0.986547" data-width="100%"><a href="https://tenor.com/view/dudu-bubu-dancing-dancung-dudu-bubu-cute-gif-2678315306440123270">Dudu Bubu Dancing</a></div><p>dance with me 💃</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="878131540913756" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-hug-spin-gif-878131540913756">Bubu Dudu Hug</a></div><p>spinny hugs</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="13881218473757867242" data-share-method="host" data-aspect-ratio="1.1236" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-gif-13881218473757867242">Bubu Dudu Sticker</a></div><p>cutie patootie</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="11245033391975806064" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-bubu-dudu-bubu-drag-dudu-bubu-take-dudu-gif-11245033391975806064">Bubu Dudu Sticker</a></div><p>come here, Bubu!</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="12459369701134837403" data-share-method="host" data-aspect-ratio="0.949799" data-width="100%"><a href="https://tenor.com/view/emrananhret-gif-12459369701134837403">Cute GIF</a></div><p>all the love 💗</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="4808275869409464176" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/ositos-gif-4808275869409464176">Ositos GIF</a> from <a href="https://tenor.com/search/ositos-gifs">Ositos GIFs</a></div><p>extra squishy hugs 🧸</p></div>
+      <div class="gif-card"><div class="tenor-gif-embed" data-postid="7840433868827523099" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-7840433868827523099">Bubu Dudu Sseeyall Sticker</a> from <a href="https://tenor.com/search/bubu+dudu-stickers">Bubu Dudu Stickers</a></div><p>Bubu &amp; Dudu forever 💞</p></div>
+    </div>
+  </section>
+
+  <div class="divider-heart">♡ ✦ ♡ ✦ ♡</div>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">our kind of date</div><h2>First, coffee. Always. ☕</h2><p>Because your love language might actually be coffee.</p></div>
+    <div class="coffee-layout">
+      <div class="coffee-copy panel">
+        <div class="coffee-cup">☕</div>
+        <h3>One coffee for Bubu...</h3>
+        <p>...and one for Dudu. A little coffee date, a long conversation, and absolutely no plans to leave. May your cup always be full and your coffee always be perfect.</p>
+        <div class="name-cloud"><span>coffee + Bubu</span><span>perfect combo ♡</span></div>
+      </div>
+      <div class="coffee-card">
+        <div class="tenor-gif-embed" data-postid="3455693249112931414" data-share-method="host" data-aspect-ratio="1.06195" data-width="100%"><a href="https://tenor.com/view/images-bubu-dudu-gif-3455693249112931414">Bubu Dudu GIF</a></div>
+        <div class="hand" style="font-size:1.3rem;color:#8c6557">coffee tastes better with you ☕♡</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">one of our happiest memories</div><h2>Our Imagica day 🎢</h2><p>That trip deserves its own little corner.</p></div>
+    <div class="panel">
+      <div class="trip-copy" style="text-align:center;max-width:700px;margin:0 auto 22px">
+        <div class="ticket">ADMIT TWO · BEST DAY EVER</div>
+        <h3>My favourite adventure buddy</h3>
+        <p>Roller coasters, laughter, silly moments and you. I don't know if it was the rides or just having you there, but that day became one of my favourite memories. Here's to this little collection of us — and a hundred more adventures.</p>
+      </div>
+      <div class="memory-grid">
+        <!-- Add 1 landscape photo and 3 portrait phone photos in the photos folder. -->
+        <figure class="memory-card landscape"><img src="photos/photo-1-landscape.jpg" alt="Our favourite landscape memory" onerror="this.style.opacity='.3'"><figcaption>Our favourite adventure ♡</figcaption></figure>
+        <figure class="memory-card portrait"><img src="photos/photo-2-landscape.jpg" alt="A favourite photo of us" onerror="this.style.opacity='.3'"><figcaption>my pretty Bubu 💗</figcaption></figure>
+        <figure class="memory-card portrait"><img src="photos/photo-3-landscape.jpg" alt="Another favourite photo of us" onerror="this.style.opacity='.3'"><figcaption>just us two 🧸</figcaption></figure>
+        <figure class="memory-card portrait"><img src="photos/photo-4-landscape.jpg" alt="One more favourite photo of us" onerror="this.style.opacity='.3'"><figcaption>forever my favourite</figcaption></figure>
+      </div>
+      <div class="name-cloud"><span>Team Bubu &amp; Dudu</span><span>more trips soon!</span></div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">the dream is BIG</div><h2>Your future concert era 🎤</h2><p>And I already know who's going to be the loudest person in the crowd.</p></div>
+    <div class="dream">
+      <div class="dream-emoji">🎤 💜 ✨ 🪩 💗</div>
+      <h3>One day, Bubu. One day.</h3>
+      <p>You'll be under those big stage lights, singing your heart out, living your dream. And somewhere in that crowd, Dudu will be screaming at the top of his lungs: <b>“BUBU! BUBU! THAT'S MY GIRL!!!”</b> I hope you never stop dreaming. I'll be cheering for you, always.</p>
+      <div class="feature-gif" style="max-width:270px">
+        <div class="tenor-gif-embed" data-postid="16942659129016571369" data-share-method="host" data-aspect-ratio="1" data-width="100%"><a href="https://tenor.com/view/bubu-dudu-sseeyall-gif-16942659129016571369">Bubu Dudu Sticker</a></div>
+        <div class="feature-gif-caption">THAT'S MY SUPERSTAR!!! 📣</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">a few thousand reasons</div><h2>Things I love about you ♡</h2></div>
+    <div class="reasons">
+      <article class="reason"><div class="emoji">🥹</div><h3>Your smile</h3><p>Instant mood-fixer. My favourite view.</p></article>
+      <article class="reason"><div class="emoji">☕</div><h3>Your coffee love</h3><p>There is always room for one more coffee.</p></article>
+      <article class="reason"><div class="emoji">🎤</div><h3>Your big dreams</h3><p>I love how your eyes light up when you talk about them.</p></article>
+      <article class="reason"><div class="emoji">🎀</div><h3>Your little ways</h3><p>All the tiny things that make you my Bubu.</p></article>
+      <article class="reason"><div class="emoji">🎢</div><h3>Our adventures</h3><p>Every trip becomes a favourite when you're there.</p></article>
+      <article class="reason"><div class="emoji">💗</div><h3>Just you</h3><p>No big reason. I love you because you're you.</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><div class="kicker">open when you need a hug</div><h2>A birthday letter for my Bubu 💌</h2></div>
+    <div class="letter">
+      <h2>To my Bubu,</h2>
+      <p>Happy birthday, my love. ❤️
+
+I hope this year brings you beautiful surprises, peaceful days, exciting adventures and all the opportunities to chase your biggest dreams. I hope you get to stand on that stage one day and hear a whole crowd cheering for you. Just know that I'll always be your loudest fan.
+
+Thank you for being my favourite person, my coffee partner, my adventure buddy and my cutest little Bubu. I love every memory we've made — especially our Imagica trip — and I can't wait for all the ones still waiting for us.
+
+Keep smiling, keep dreaming, and keep being your wonderfully silly, adorable self. You deserve the whole universe, Minu.
+
+Happy birthday, Mayu. I love you so, so much. 🥹💗</p>
+      <p class="sign">— Your Dudu, forever ♡</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="huge">I love you, Bubu! ♡</div>
+    <p>Happy birthday, Minu · Mau · Mayu · Pillu · Tingu</p>
+    <div style="font-size:2rem;margin-top:16px">🧸 💗 🧸</div>
+    <div class="pill">This little corner of the internet belongs to you ♡</div>
+  </footer>
+</div>
+
+<div id="celebration" aria-hidden="true"></div>
+<div id="partyBanner" class="party-banner hidden">HAPPY BIRTHDAY, MY BUBU!!! 💗🎀🧸</div>
+
+<!-- Load Tenor's embed script once for all GIFs on the page. -->
+<script async src="https://tenor.com/embed.js"></script>
+<script>
+/* ============================================================
+   QUICK SETTINGS — IMPORTANT BEFORE YOU SHARE THE LINK
+   ============================================================ */
+const BYPASS_COUNTDOWN = true; // TEST: true opens immediately. HOST: keep false.
+const TARGET_TIME = "2026-12-02T00:00:00+05:30"; // Midnight IST
+const CELEBRATION_MS = 5 * 60 * 1000; // Exactly five minutes
+/* ============================================================ */
+
+const gate = document.getElementById("gate");
+const birthday = document.getElementById("birthday");
+const celebration = document.getElementById("celebration");
+const partyBanner = document.getElementById("partyBanner");
+let partyInterval = null;
+let partyStopTimer = null;
+
+function showBirthday() {
+  gate.classList.add("hidden");
+  birthday.classList.remove("hidden");
+  window.scrollTo(0, 0);
+}
+
+function spawnPartyBit() {
+  const bits = ["💗","💕","💖","💘","💝","❤️","🩷","🎀","🧸","🌸","✨","💐","🥳","☕","⭐"];
+  const el = document.createElement("span");
+  el.className = "party-bit";
+  el.textContent = bits[Math.floor(Math.random() * bits.length)];
+  el.style.setProperty("--x", Math.random() * 100 + "vw");
+  el.style.setProperty("--size", (18 + Math.random() * 28) + "px");
+  el.style.setProperty("--duration", (3.8 + Math.random() * 3.8) + "s");
+  el.style.setProperty("--sway", (Math.random() * 180 - 90) + "px");
+  el.style.setProperty("--spin", (Math.random() * 500 - 250) + "deg");
+  celebration.appendChild(el);
+  setTimeout(() => el.remove(), 8000);
+}
+
+function startFiveMinuteLoveStorm(remainingMs) {
+  if (remainingMs <= 0) return;
+  partyBanner.classList.remove("hidden");
+  // A big first burst, then a continuous rain of hearts, bears and sparkles.
+  for (let i = 0; i < 115; i++) setTimeout(spawnPartyBit, i * 13);
+  partyInterval = setInterval(spawnPartyBit, 115);
+  partyStopTimer = setTimeout(() => {
+    clearInterval(partyInterval);
+    partyBanner.classList.add("hidden");
+    // Let the last falling emojis finish their animation before clearing.
+    setTimeout(() => celebration.replaceChildren(), 8500);
+  }, remainingMs);
+}
+
+function unlock() {
+  showBirthday();
+  const target = new Date(TARGET_TIME).getTime();
+  const elapsed = Date.now() - target;
+  const remaining = BYPASS_COUNTDOWN ? CELEBRATION_MS : CELEBRATION_MS - Math.max(0, elapsed);
+  if (remaining > 0) startFiveMinuteLoveStorm(remaining);
+}
+
+function updateCountdown() {
+  const diff = new Date(TARGET_TIME).getTime() - Date.now();
+  if (diff <= 0) {
+    clearInterval(countdownInterval);
+    unlock();
+    return;
+  }
+  document.getElementById("days").textContent = String(Math.floor(diff / 86400000)).padStart(2,"0");
+  document.getElementById("hours").textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2,"0");
+  document.getElementById("minutes").textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2,"0");
+  document.getElementById("seconds").textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2,"0");
+}
+
+let countdownInterval;
+if (BYPASS_COUNTDOWN || Date.now() >= new Date(TARGET_TIME).getTime()) {
+  unlock();
+} else {
+  updateCountdown();
+  countdownInterval = setInterval(updateCountdown, 1000);
+}
+
+// Gentle ambient floaties across the page.
+const floatBg = document.getElementById("floatBg");
+const ambient = ["♡","✧","💕","🌸","✨","🎀"];
+for (let i = 0; i < 17; i++) {
+  const el = document.createElement("i");
+  el.textContent = ambient[i % ambient.length];
+  el.style.left = Math.random() * 100 + "%";
+  el.style.animationDuration = (16 + Math.random() * 18) + "s";
+  el.style.animationDelay = (-Math.random() * 25) + "s";
+  el.style.fontSize = (15 + Math.random() * 17) + "px";
+  floatBg.appendChild(el);
+}
+</script>
+</body>
+</html>
